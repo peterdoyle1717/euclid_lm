@@ -1,0 +1,9 @@
+# build artifacts
+bin/
+*.o
+
+# smoke test scratch
+tmp_smoke/
+
+# any local run dirs (typical pattern: runs/, /tmp/oneshot_*/)
+runs/
